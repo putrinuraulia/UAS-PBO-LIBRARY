@@ -1,0 +1,17 @@
+{
+  "name": "udinus-library",
+  "version": "1.0.0",
+  "description": "UTS - UDINUS Digital Library System",
+  "type": "module",
+  "scripts": {
+    "start": "npx tsx main.ts",
+    "test": "npx vitest run",
+    "test:watch": "npx vitest"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^2.0.0"
+  }
+}
